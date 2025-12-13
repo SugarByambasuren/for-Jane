@@ -1,7 +1,7 @@
 // Edit these to match your girlfriend + you
 const CONFIG = {
-  fromName: "J",
-  byName: "J"
+  fromName: "SugarBoo",
+  byName: "SugarBoo"
 };
 
 document.getElementById("fromName").textContent = CONFIG.fromName;
