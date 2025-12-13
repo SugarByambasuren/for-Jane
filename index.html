@@ -8,162 +8,143 @@
 </head>
 
 <body>
-  <!-- Top bar -->
-  <header class="top">
-    <div class="left">FROM <span id="fromName">J</span></div>
 
-    <div class="center">
-      <div class="title">FOR LOVE</div>
-      <nav class="nav">
-        <a href="#home">Home</a>
-        <a href="#letters">Letters</a>
-        <a href="#music">Music</a>
-        <a href="#video">A video</a>
-        <a href="#by">By <span id="byName">J</span>.</a>
-      </nav>
+<!-- TOP NAV -->
+<header class="top">
+  <div class="left">FROM <span id="fromName"></span></div>
+
+  <div class="center">
+    <div class="title">FOR LOVE</div>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#letters">Letters</a>
+      <a href="#gallery">Us</a>
+      <a href="#music">Music</a>
+      <a href="#by">By</a>
+    </nav>
+  </div>
+
+  <div class="dot"></div>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="section hero">
+  <h1>Welcome to my website for you.</h1>
+  <p class="sub">
+    I made this page just for you, so you always know how much I love you.
+  </p>
+
+  <!-- hero image -->
+  <img class="heroImg" src="assets/photos/1.jpg" alt="Us">
+</section>
+
+<!-- LETTERS -->
+<section id="letters" class="section">
+  <h2>Letters</h2>
+  <p class="sub">Little notes from my heart.</p>
+
+  <div class="grid">
+    <div class="card">
+      <p>You are my safe place.</p>
     </div>
-
-    <div class="dot" aria-hidden="true"></div>
-  </header>
-
-  <main>
-    <!-- HOME -->
-    <section id="home" class="section hero">
-      <h1>Welcome to my website for you.</h1>
-      <p class="sub">
-        Here I compiled all my favorite pictures of us, letters, and a song.
-      </p>
-
-      <div class="heroMedia">
-        <!-- replace src with your photo -->
-        <img class="heroImg" src="assets/hero.jpg" alt="Us" />
-      </div>
-    </section>
-
-    <!-- LETTERS -->
-    <section id="letters" class="section">
-      <h2>Letters</h2>
-      <p class="sub">Categorized letters.</p>
-
-      <div class="chips" id="chips">
-        <button class="chip active" data-filter="all">all</button>
-        <button class="chip" data-filter="love">love</button>
-        <button class="chip" data-filter="health">health</button>
-        <button class="chip" data-filter="career">career</button>
-        <button class="chip" data-filter="you">you.</button>
-      </div>
-
-      <div class="grid" id="lettersGrid">
-        <!-- Letter cards (edit these) -->
-        <article class="card" data-tags="love you">
-          <p class="quote">“Thank you for being patient on my worst days.”</p>
-          <div class="tags">
-            <span class="tag love">LOVE</span>
-            <span class="tag you">YOU.</span>
-          </div>
-        </article>
-
-        <article class="card" data-tags="career">
-          <p class="quote">“I’m proud of you. Keep going — I’m always with you.”</p>
-          <div class="tags">
-            <span class="tag career">CAREER</span>
-          </div>
-        </article>
-
-        <article class="card" data-tags="health you">
-          <p class="quote">“Please rest. Drink water. I want you safe and happy.”</p>
-          <div class="tags">
-            <span class="tag health">HEALTH</span>
-            <span class="tag you">YOU.</span>
-          </div>
-        </article>
-
-        <article class="card" data-tags="love">
-          <p class="quote">“I want to spend the rest of my life with you.”</p>
-          <div class="tags">
-            <span class="tag love">LOVE</span>
-          </div>
-        </article>
-
-        <article class="card" data-tags="love career">
-          <p class="quote">“You inspire me. I want to build a future with you.”</p>
-          <div class="tags">
-            <span class="tag love">LOVE</span>
-            <span class="tag career">CAREER</span>
-          </div>
-        </article>
-
-        <article class="card" data-tags="you">
-          <p class="quote">“If you ever feel alone, come back to this page.”</p>
-          <div class="tags">
-            <span class="tag you">YOU.</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- MUSIC -->
-   <!-- MUSIC -->
-<section id="music" class="section">
-  <h2>Music</h2>
-  <p class="sub">This song reminds me of you.</p>
-
-  <div class="musicBox">
-    <iframe
-      style="border-radius:14px"
-      src="https://open.spotify.com/embed/album/7nn1XQPUImNfk2ApbEfSlI?utm_source=generator&theme=0"
-      width="100%"
-      height="380"
-      frameborder="0"
-      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-      loading="lazy">
-    </iframe>
+    <div class="card">
+      <p>I’m proud of you every single day.</p>
+    </div>
+    <div class="card">
+      <p>Thank you for choosing me.</p>
+    </div>
   </div>
 </section>
-      <p class="sub">This song reminds me of you.</p>
 
-      <div class="musicBox">
-        <!-- Option A: use your own mp3 -->
-        <audio id="audio" controls preload="metadata">
-          <source src="assets/song.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
+<!-- GALLERY -->
+<section id="gallery" class="section">
+  <h2>Us</h2>
+  <p class="sub">My favorite moments with you.</p>
 
-        <div class="tiny">
-          Tip: Put your song file at <code>assets/song.mp3</code>
-          (or replace with Spotify/Apple embed later).
-        </div>
-      </div>
-    </section>
+  <div class="gallery">
 
-    <!-- VIDEO -->
-    <section id="video" class="section">
-      <h2>A video</h2>
-      <p class="sub">Wherein I see what the future holds, I want to build a family with you.</p>
+    <!-- PHOTO -->
+    <div class="media">
+      <img src="assets/photos/1.jpg" alt="Us photo 1">
+    </div>
 
-      <div class="videoWrap">
-        <!-- Option A: local video file -->
-        <video controls playsinline preload="metadata" poster="assets/video-poster.jpg">
-          <source src="assets/video.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-      </div>
+    <div class="media">
+      <img src="assets/photos/2.jpg" alt="Us photo 2">
+    </div>
 
-      <div class="tiny">
-        Tip: Put your video at <code>assets/video.mp4</code>
-      </div>
-    </section>
+    <!-- VIDEO (.MOV) -->
+    <div class="media">
+      <video controls playsinline preload="metadata">
+        <source src="assets/videos/1.mov" type="video/quicktime">
+        Your browser does not support the video tag.
+      </video>
+    </div>
 
-    <!-- BY -->
-    <section id="by" class="section by">
-      <h2>By <span id="byName2">J</span>.</h2>
-      <p class="sub">
-        Made with love. If you made it here, thank you for existing.
-      </p>
-      <p class="tiny">© <span id="year"></span> • FOR LOVE</p>
-    </section>
-  </main>
+    <div class="media">
+      <img src="assets/photos/3.jpg" alt="Us photo 3">
+    </div>
 
-  <script src="script.js"></script>
+    <!-- VIDEO (.MOV) -->
+    <div class="media">
+      <video controls playsinline preload="metadata">
+        <source src="assets/videos/2.mov" type="video/quicktime">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+
+    <div class="media">
+      <img src="assets/photos/4.jpg" alt="Us photo 4">
+    </div>
+
+    <!-- VIDEO (.MOV) -->
+    <div class="media">
+      <video controls playsinline preload="metadata">
+        <source src="assets/videos/3.mov" type="video/quicktime">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+
+    <div class="media">
+      <img src="assets/photos/5.jpg" alt="Us photo 5">
+    </div>
+
+    <!-- VIDEO (.MOV) -->
+    <div class="media">
+      <video controls playsinline preload="metadata">
+        <source src="assets/videos/4.mov" type="video/quicktime">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+
+  </div>
+</section>
+
+<!-- MUSIC -->
+<section id="music" class="section">
+  <h2>Music</h2>
+  <p class="sub">This album reminds me of you.</p>
+
+  <iframe
+    style="border-radius:14px"
+    src="https://open.spotify.com/embed/album/7nn1XQPUImNfk2ApbEfSlI?theme=0"
+    width="100%"
+    height="380"
+    frameborder="0"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+    loading="lazy">
+  </iframe>
+</section>
+
+<!-- BY -->
+<section id="by" class="section by">
+  <h2>By <span id="byName"></span>.</h2>
+  <p class="sub">Made with love, just for you.</p>
+</section>
+
+</main>
+
+<script src="script.js"></script>
 </body>
 </html>
