@@ -1,17 +1,15 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FOR LOVE</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-<!-- TOP NAV -->
 <header class="top">
-  <div class="left">FROM <span id="fromName"></span></div>
+  <div class="left">FROM SugarBoo</div>
 
   <div class="center">
     <div class="title">FOR LOVE</div>
@@ -20,7 +18,7 @@
       <a href="#letters">Letters</a>
       <a href="#gallery">Us</a>
       <a href="#music">Music</a>
-      <a href="#by">By</a>
+      <a href="#by">By SugarBoo.</a>
     </nav>
   </div>
 
@@ -29,122 +27,67 @@
 
 <main>
 
-<!-- HOME -->
-<section id="home" class="section hero">
+<section id="home" class="section">
   <h1>Welcome to my website for you.</h1>
   <p class="sub">
-    I made this page just for you, so you always know how much I love you.
+    Here I collected letters, memories, and moments that mean everything to me.
   </p>
-
-  <!-- hero image -->
-  <img class="heroImg" src="assets/photos/1.jpg" alt="Us">
 </section>
 
-<!-- LETTERS -->
 <section id="letters" class="section">
   <h2>Letters</h2>
-  <p class="sub">Little notes from my heart.</p>
+  <p class="sub">Small notes from my heart.</p>
 
-  <div class="grid">
-    <div class="card">
-      <p>You are my safe place.</p>
-    </div>
-    <div class="card">
-      <p>I’m proud of you every single day.</p>
-    </div>
-    <div class="card">
-      <p>Thank you for choosing me.</p>
-    </div>
+  <div class="letters">
+    <div class="letter">I love you more than you know.</div>
+    <div class="letter">Thank you for being patient with me.</div>
+    <div class="letter">You are my favorite person.</div>
+    <div class="letter">I’m proud of you every day.</div>
+    <div class="letter">If you ever doubt yourself, read this again.</div>
+    <div class="letter">I choose you.</div>
   </div>
 </section>
 
-<!-- GALLERY -->
 <section id="gallery" class="section">
   <h2>Us</h2>
-  <p class="sub">My favorite moments with you.</p>
+  <p class="sub">Moments I never want to forget.</p>
 
   <div class="gallery">
+    <img src="assets/photos/1.jpg">
+    <img src="assets/photos/2.jpg">
 
-    <!-- PHOTO -->
-    <div class="media">
-      <img src="assets/photos/1.jpg" alt="Us photo 1">
-    </div>
+    <video controls playsinline>
+      <source src="assets/videos/1.mov" type="video/quicktime">
+    </video>
 
-    <div class="media">
-      <img src="assets/photos/2.jpg" alt="Us photo 2">
-    </div>
+    <img src="assets/photos/3.jpg">
 
-    <!-- VIDEO (.MOV) -->
-    <div class="media">
-      <video controls playsinline preload="metadata">
-        <source src="assets/videos/1.mov" type="video/quicktime">
-        Your browser does not support the video tag.
-      </video>
-    </div>
+    <video controls playsinline>
+      <source src="assets/videos/2.mov" type="video/quicktime">
+    </video>
 
-    <div class="media">
-      <img src="assets/photos/3.jpg" alt="Us photo 3">
-    </div>
-
-    <!-- VIDEO (.MOV) -->
-    <div class="media">
-      <video controls playsinline preload="metadata">
-        <source src="assets/videos/2.mov" type="video/quicktime">
-        Your browser does not support the video tag.
-      </video>
-    </div>
-
-    <div class="media">
-      <img src="assets/photos/4.jpg" alt="Us photo 4">
-    </div>
-
-    <!-- VIDEO (.MOV) -->
-    <div class="media">
-      <video controls playsinline preload="metadata">
-        <source src="assets/videos/3.mov" type="video/quicktime">
-        Your browser does not support the video tag.
-      </video>
-    </div>
-
-    <div class="media">
-      <img src="assets/photos/5.jpg" alt="Us photo 5">
-    </div>
-
-    <!-- VIDEO (.MOV) -->
-    <div class="media">
-      <video controls playsinline preload="metadata">
-        <source src="assets/videos/4.mov" type="video/quicktime">
-        Your browser does not support the video tag.
-      </video>
-    </div>
-
+    <img src="assets/photos/4.jpg">
   </div>
 </section>
 
-<!-- MUSIC -->
 <section id="music" class="section">
   <h2>Music</h2>
   <p class="sub">This album reminds me of you.</p>
 
   <iframe
-    style="border-radius:14px"
     src="https://open.spotify.com/embed/album/7nn1XQPUImNfk2ApbEfSlI?theme=0"
     width="100%"
     height="380"
     frameborder="0"
-    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-    loading="lazy">
+    allow="autoplay; encrypted-media">
   </iframe>
 </section>
 
-<!-- BY -->
 <section id="by" class="section by">
-  <h2>By <span id="byName"></span>.</h2>
-  <p class="sub">Made with love, just for you.</p>
+  <h2>By SugarBoo.</h2>
+  <p class="sub">Made with love.</p>
 </section>
 
 </main>
-
-<script src="script.js"></script>
 </body>
 </html>
