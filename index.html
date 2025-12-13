@@ -1,93 +1,168 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>FOR LOVE</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
+  <header class="top">
+    <div class="left">FROM <span id="fromName"></span></div>
 
-<header class="top">
-  <div class="left">FROM SugarBoo</div>
+    <div class="center">
+      <div class="title">FOR LOVE</div>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#letters">Letters</a>
+        <a href="#gallery">Us</a>
+        <a href="#music">Music</a>
+        <a href="#by">By <span id="byNameInline"></span>.</a>
+      </nav>
+    </div>
 
-  <div class="center">
-    <div class="title">FOR LOVE</div>
-    <nav class="nav">
-      <a href="#home">Home</a>
-      <a href="#letters">Letters</a>
-      <a href="#gallery">Us</a>
-      <a href="#music">Music</a>
-      <a href="#by">By SugarBoo.</a>
-    </nav>
+    <div class="dot" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="section">
+      <h1>Welcome to my website for you.</h1>
+      <p class="sub">
+        I made this page so you always remember how loved you are.
+      </p>
+    </section>
+
+    <!-- LETTERS -->
+    <section id="letters" class="section">
+      <h2>Letters</h2>
+      <p class="sub">Categorized letters.</p>
+
+      <div class="chips" id="chips">
+        <button class="chip active" data-filter="all">all</button>
+        <button class="chip" data-filter="love">love</button>
+        <button class="chip" data-filter="health">health</button>
+        <button class="chip" data-filter="career">career</button>
+        <button class="chip" data-filter="you">you.</button>
+      </div>
+
+      <div class="letters" id="lettersGrid">
+        <article class="card" data-tags="love you">
+          <p class="quote">“I love you more than you know.”</p>
+          <div class="tags">
+            <span class="tag love">LOVE</span><span class="tag you">YOU.</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="career">
+          <p class="quote">“I’m proud of you. Keep going.”</p>
+          <div class="tags">
+            <span class="tag career">CAREER</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="health you">
+          <p class="quote">“Please rest. I want you safe and happy.”</p>
+          <div class="tags">
+            <span class="tag health">HEALTH</span><span class="tag you">YOU.</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="love">
+          <p class="quote">“You’re my favorite person.”</p>
+          <div class="tags">
+            <span class="tag love">LOVE</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="you">
+          <p class="quote">“If you ever feel alone, come back to this page.”</p>
+          <div class="tags">
+            <span class="tag you">YOU.</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="love career">
+          <p class="quote">“I want to build a future with you.”</p>
+          <div class="tags">
+            <span class="tag love">LOVE</span><span class="tag career">CAREER</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section">
+      <h2>Us</h2>
+      <p class="sub">Some of my favorite moments with you.</p>
+
+      <div class="gallery">
+        <!-- Photos (tap opens fullscreen) -->
+        <figure class="media">
+          <img class="lightboxable" src="assets/photos/1.jpg" alt="Us photo 1" />
+        </figure>
+        <figure class="media">
+          <img class="lightboxable" src="assets/photos/2.jpg" alt="Us photo 2" />
+        </figure>
+        <figure class="media">
+          <img class="lightboxable" src="assets/photos/3.jpg" alt="Us photo 3" />
+        </figure>
+
+        <!-- Videos -->
+        <figure class="media">
+          <video controls playsinline preload="metadata">
+            <source src="assets/videos/1.mov" type="video/quicktime" />
+          </video>
+        </figure>
+
+        <figure class="media">
+          <video controls playsinline preload="metadata">
+            <source src="assets/videos/2.mov" type="video/quicktime" />
+          </video>
+        </figure>
+      </div>
+
+      <p class="tiny">
+        Tip: If a video won’t play after publishing, convert it to <code>.mp4</code> (H.264) and update the src.
+      </p>
+    </section>
+
+    <!-- MUSIC -->
+    <section id="music" class="section">
+      <h2>Music</h2>
+      <p class="sub">This album reminds me of you.</p>
+
+      <div class="musicWrap">
+        <iframe
+          title="Spotify album"
+          src="https://open.spotify.com/embed/album/7nn1XQPUImNfk2ApbEfSlI?theme=0"
+          width="100%"
+          height="380"
+          frameborder="0"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+
+    <!-- BY -->
+    <section id="by" class="section by">
+      <h2>By <span id="byName"></span>.</h2>
+      <p class="sub">Made with love.</p>
+      <p class="tiny">© <span id="year"></span> • FOR LOVE</p>
+    </section>
+  </main>
+
+  <!-- Back to top -->
+  <button id="toTop" class="toTop" type="button" aria-label="Back to top">↑</button>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button id="lbClose" class="lbClose" type="button" aria-label="Close">✕</button>
+    <img id="lbImg" alt="" />
   </div>
 
-  <div class="dot"></div>
-</header>
-
-<main>
-
-<section id="home" class="section">
-  <h1>Welcome to my website for you.</h1>
-  <p class="sub">
-    Here I collected letters, memories, and moments that mean everything to me.
-  </p>
-</section>
-
-<section id="letters" class="section">
-  <h2>Letters</h2>
-  <p class="sub">Small notes from my heart.</p>
-
-  <div class="letters">
-    <div class="letter">I love you more than you know.</div>
-    <div class="letter">Thank you for being patient with me.</div>
-    <div class="letter">You are my favorite person.</div>
-    <div class="letter">I’m proud of you every day.</div>
-    <div class="letter">If you ever doubt yourself, read this again.</div>
-    <div class="letter">I choose you.</div>
-  </div>
-</section>
-
-<section id="gallery" class="section">
-  <h2>Us</h2>
-  <p class="sub">Moments I never want to forget.</p>
-
-  <div class="gallery">
-    <img src="assets/photos/1.jpg">
-    <img src="assets/photos/2.jpg">
-
-    <video controls playsinline>
-      <source src="assets/videos/1.mov" type="video/quicktime">
-    </video>
-
-    <img src="assets/photos/3.jpg">
-
-    <video controls playsinline>
-      <source src="assets/videos/2.mov" type="video/quicktime">
-    </video>
-
-    <img src="assets/photos/4.jpg">
-  </div>
-</section>
-
-<section id="music" class="section">
-  <h2>Music</h2>
-  <p class="sub">This album reminds me of you.</p>
-
-  <iframe
-    src="https://open.spotify.com/embed/album/7nn1XQPUImNfk2ApbEfSlI?theme=0"
-    width="100%"
-    height="380"
-    frameborder="0"
-    allow="autoplay; encrypted-media">
-  </iframe>
-</section>
-
-<section id="by" class="section by">
-  <h2>By SugarBoo.</h2>
-  <p class="sub">Made with love.</p>
-</section>
-
-</main>
+  <script src="script.js"></script>
 </body>
 </html>
